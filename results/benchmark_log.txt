@@ -1,0 +1,81 @@
+
+=== Experiment 1: optimality gap, n=12 ===
+                              mean_length  ...  mean_runtime_s
+method                                    ...                
+Hill Climbing (20 restarts)      323.968  ...           0.003
+Hill Climbing (from NN)          327.943  ...           0.000
+Nearest Neighbor                 345.189  ...           0.000
+Optimal (Held-Karp)              323.968  ...           0.051
+Random                           619.253  ...           0.000
+Simulated Annealing              323.968  ...           0.219
+
+[6 rows x 4 columns]
+  [uniform] n=10 done
+  [uniform] n=25 done
+  [uniform] n=50 done
+  [uniform] n=100 done
+  [uniform] n=150 done
+  [uniform] n=200 done
+
+=== Experiment 2: scaling (uniform) ===
+method  Hill Climbing (20 restarts)  ...  Simulated Annealing
+n                                    ...                     
+10                            284.7  ...                284.7
+25                            431.1  ...                430.6
+50                            574.1  ...                569.7
+100                           814.0  ...                803.9
+150                          1011.6  ...                980.8
+200                          1152.3  ...               1114.5
+
+[6 rows x 5 columns]
+method  Hill Climbing (20 restarts)  ...  Simulated Annealing
+n                                    ...                     
+10                            13.01  ...                13.01
+25                            13.82  ...                13.92
+50                            15.71  ...                16.37
+100                           14.57  ...                15.63
+150                           16.00  ...                18.51
+200                           15.12  ...                17.90
+
+[6 rows x 5 columns]
+  [clustered] n=10 done
+  [clustered] n=25 done
+  [clustered] n=50 done
+  [clustered] n=100 done
+  [clustered] n=150 done
+  [clustered] n=200 done
+
+=== Experiment 2: scaling (clustered) ===
+method  Hill Climbing (20 restarts)  ...  Simulated Annealing
+n                                    ...                     
+10                            145.5  ...                145.5
+25                            196.9  ...                196.7
+50                            267.7  ...                266.7
+100                           452.0  ...                441.2
+150                           598.1  ...                579.7
+200                           734.3  ...                714.1
+
+[6 rows x 5 columns]
+method  Hill Climbing (20 restarts)  ...  Simulated Annealing
+n                                    ...                     
+10                             6.95  ...                 6.95
+25                            13.37  ...                13.43
+50                            16.64  ...                16.97
+100                           18.55  ...                20.50
+150                           18.74  ...                21.33
+200                           13.90  ...                16.27
+
+[6 rows x 5 columns]
+
+=== Experiment 3: n=100 clustered ===
+NN=506.4  HC=490.5  SA=461.1  SA acceptance rate=0.009
+
+=== Experiment 4: SA cooling-rate sensitivity (n=100) ===
+    alpha  mean_length  improve_vs_nn_pct  mean_runtime_s
+0  0.900      843.784             16.269           0.072
+1  0.950      833.981             17.212           0.144
+2  0.980      807.197             19.889           0.358
+3  0.990      805.118             20.115           0.731
+4  0.995      801.719             20.430           1.501
+
+All results saved in ./results/
